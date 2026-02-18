@@ -7,3 +7,18 @@ motionData
 coverage
 .nyc_output
 dist
+
+# OpenHands workspace artifacts
+conversations/
+bash_events/
+
+# Local .NET SDK (installed in this workspace)
+.dotnet/
+
+# C# build artifacts
+src-cs/**/bin/
+src-cs/**/obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates

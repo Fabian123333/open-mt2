@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/src-cs/">
+    <Project Path="src-cs/OpenMt2.AuthServer/OpenMt2.AuthServer.csproj" />
+    <Project Path="src-cs/OpenMt2.Core/OpenMt2.Core.csproj" />
+    <Project Path="src-cs/OpenMt2.GameServer/OpenMt2.GameServer.csproj" />
+  </Folder>
+</Solution>
